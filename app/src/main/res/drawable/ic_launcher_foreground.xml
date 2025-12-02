@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Прозрачный фон -->
+    <item>
+        <color android:color="@android:color/transparent"/>
+    </item>
+
+    <!-- Логотип по центру -->
+    <item
+        android:drawable="@drawable/logo"
+        android:gravity="center"
+        android:left="12dp"
+        android:top="12dp"
+        android:right="12dp"
+        android:bottom="12dp"/>
+</layer-list>
